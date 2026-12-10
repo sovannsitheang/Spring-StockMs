@@ -42,15 +42,18 @@ public class UserServiceImpl implements UserService {
     }
 
     @Override
-    public UserResponse create(UserCreateRequest userCreateRequest){
+    public UserResponse create(UserCreateRequest userCreateRequest) {
 
 //        validate username
-        userRepository.findByUsername(userCreateRequest.username())
+
+        /* userRepository.findByUsername(userCreateRequest.username())
                 .ifPresent(user -> {
                     throw new ResponseStatusException(HttpStatus.CONFLICT, "Username already exists");
-                });
-
-        //        validate password
+                }); */
+        if (userRepository.existsByUsername(userCreateRequest.username())) {
+            throw new ResponseStatusException(HttpStatus.BAD_REQUEST, "Username already exists");
+        }
+//        validate password
 
 //        transfer of map dto to entity
 
@@ -91,7 +94,7 @@ public class UserServiceImpl implements UserService {
     }
 
 
-    }
+}
 
 
 
