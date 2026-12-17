@@ -1,4 +1,4 @@
-package kh.edu.istad.restapi.exception;
+package kh.edu.istad.stockms.exception;
 
 import lombok.Builder;
 

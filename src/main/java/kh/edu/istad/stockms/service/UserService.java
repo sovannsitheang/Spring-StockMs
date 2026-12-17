@@ -1,9 +1,9 @@
-package kh.edu.istad.restapi.service;
+package kh.edu.istad.stockms.service;
 
 
-import kh.edu.istad.restapi.dto.UserCreateRequest;
-import kh.edu.istad.restapi.dto.UserResponse;
-import kh.edu.istad.restapi.dto.UserUpdateRequest;
+import kh.edu.istad.stockms.dto.UserCreateRequest;
+import kh.edu.istad.stockms.dto.UserResponse;
+import kh.edu.istad.stockms.dto.UserUpdateRequest;
 import org.springframework.data.domain.Page;
 
 import java.util.List;

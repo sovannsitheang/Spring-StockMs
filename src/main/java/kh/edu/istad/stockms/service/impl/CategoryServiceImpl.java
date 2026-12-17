@@ -1,11 +1,11 @@
-package kh.edu.istad.restapi.service.impl;
+package kh.edu.istad.stockms.service.impl;
 
-import kh.edu.istad.restapi.dto.CategoryResponse;
-import kh.edu.istad.restapi.dto.CategoryUpdateIconRequest;
-import kh.edu.istad.restapi.mapper.CategoryMapper;
-import kh.edu.istad.restapi.model.Category;
-import kh.edu.istad.restapi.repository.CategoryRepository;
-import kh.edu.istad.restapi.service.CategoryService;
+import kh.edu.istad.stockms.dto.CategoryResponse;
+import kh.edu.istad.stockms.dto.CategoryUpdateIconRequest;
+import kh.edu.istad.stockms.mapper.CategoryMapper;
+import kh.edu.istad.stockms.model.Category;
+import kh.edu.istad.stockms.repository.CategoryRepository;
+import kh.edu.istad.stockms.service.CategoryService;
 import lombok.RequiredArgsConstructor;
 import org.springframework.data.domain.Sort;
 import org.springframework.http.HttpStatus;

@@ -1,4 +1,4 @@
-package kh.edu.istad.restapi.dto;
+package kh.edu.istad.stockms.dto;
 
 import jakarta.validation.constraints.NotBlank;
 

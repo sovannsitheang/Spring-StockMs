@@ -1,4 +1,4 @@
-package kh.edu.istad.restapi.exception;
+package kh.edu.istad.stockms.exception;
 
 import lombok.extern.slf4j.Slf4j;
 import org.springframework.http.ProblemDetail;

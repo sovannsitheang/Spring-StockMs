@@ -1,4 +1,4 @@
-package kh.edu.istad.restapi.model;
+package kh.edu.istad.stockms.model;
 
 import jakarta.persistence.*;
 import lombok.Getter;
@@ -11,10 +11,11 @@ import java.util.UUID;
 @Setter
 @NoArgsConstructor
 @Entity
-@Table(name = "m2_customers")
+@Table(name = "customers")
 
 public class Customer {
     @Id
+    @GeneratedValue(strategy = GenerationType.UUID)
     private UUID id;
     @Column(nullable = false, unique = true, length = 12)
     private String phoneNumber;

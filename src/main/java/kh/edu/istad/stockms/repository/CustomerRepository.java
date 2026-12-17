@@ -1,6 +1,6 @@
-package kh.edu.istad.restapi.repository;
+package kh.edu.istad.stockms.repository;
 
-import kh.edu.istad.restapi.model.Customer;
+import kh.edu.istad.stockms.model.Customer;
 import org.springframework.data.jpa.repository.JpaRepository;
 
 import java.util.UUID;

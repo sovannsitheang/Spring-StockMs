@@ -1,7 +1,7 @@
-package kh.edu.istad.restapi.controller;
+package kh.edu.istad.stockms.controller;
 
-import kh.edu.istad.restapi.dto.ProductResponse;
-import kh.edu.istad.restapi.service.ProductService;
+import kh.edu.istad.stockms.dto.ProductResponse;
+import kh.edu.istad.stockms.service.ProductService;
 import lombok.RequiredArgsConstructor;
 import org.springframework.web.bind.annotation.GetMapping;
 import org.springframework.web.bind.annotation.RequestMapping;

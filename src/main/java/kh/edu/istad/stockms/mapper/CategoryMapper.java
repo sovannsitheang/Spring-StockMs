@@ -1,7 +1,7 @@
-package kh.edu.istad.restapi.mapper;
+package kh.edu.istad.stockms.mapper;
 
-import kh.edu.istad.restapi.dto.CategoryResponse;
-import kh.edu.istad.restapi.model.Category;
+import kh.edu.istad.stockms.dto.CategoryResponse;
+import kh.edu.istad.stockms.model.Category;
 import org.mapstruct.Mapper;
 
 import java.util.List;

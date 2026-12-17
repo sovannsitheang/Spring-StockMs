@@ -1,9 +1,9 @@
-package kh.edu.istad.restapi.controller;
+package kh.edu.istad.stockms.controller;
 
 import jakarta.validation.Valid;
-import kh.edu.istad.restapi.dto.CategoryResponse;
-import kh.edu.istad.restapi.dto.CategoryUpdateIconRequest;
-import kh.edu.istad.restapi.service.CategoryService;
+import kh.edu.istad.stockms.dto.CategoryResponse;
+import kh.edu.istad.stockms.dto.CategoryUpdateIconRequest;
+import kh.edu.istad.stockms.service.CategoryService;
 import lombok.RequiredArgsConstructor;
 import org.springframework.web.bind.annotation.*;
 

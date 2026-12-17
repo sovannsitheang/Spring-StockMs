@@ -1,11 +1,11 @@
-package kh.edu.istad.restapi.dto;
+package kh.edu.istad.stockms.dto;
 
 import jakarta.validation.constraints.NotBlank;
 import jakarta.validation.constraints.Size;
 
 public record UserCreateRequest(
         @NotBlank
-        @Size(min = 5, max = 40)
+        @Size(min = 5, max = 32)
         String username,
 
         @NotBlank

@@ -1,12 +1,12 @@
-package kh.edu.istad.restapi.service.impl;
+package kh.edu.istad.stockms.service.impl;
 
-import kh.edu.istad.restapi.dto.UserCreateRequest;
-import kh.edu.istad.restapi.dto.UserResponse;
-import kh.edu.istad.restapi.dto.UserUpdateRequest;
-import kh.edu.istad.restapi.mapper.UserMapper;
-import kh.edu.istad.restapi.model.User;
-import kh.edu.istad.restapi.repository.UserRepository;
-import kh.edu.istad.restapi.service.UserService;
+import kh.edu.istad.stockms.dto.UserCreateRequest;
+import kh.edu.istad.stockms.dto.UserResponse;
+import kh.edu.istad.stockms.dto.UserUpdateRequest;
+import kh.edu.istad.stockms.mapper.UserMapper;
+import kh.edu.istad.stockms.model.User;
+import kh.edu.istad.stockms.repository.UserRepository;
+import kh.edu.istad.stockms.service.UserService;
 import lombok.RequiredArgsConstructor;
 import org.springframework.data.domain.Page;
 import org.springframework.data.domain.PageRequest;

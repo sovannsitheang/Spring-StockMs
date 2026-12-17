@@ -1,6 +1,6 @@
-package kh.edu.istad.restapi.service;
+package kh.edu.istad.stockms.service;
 
-import kh.edu.istad.restapi.dto.ProductResponse;
+import kh.edu.istad.stockms.dto.ProductResponse;
 
 import java.util.List;
 

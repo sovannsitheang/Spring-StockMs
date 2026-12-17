@@ -1,7 +1,7 @@
-package kh.edu.istad.restapi.service;
+package kh.edu.istad.stockms.service;
 
-import kh.edu.istad.restapi.dto.CategoryResponse;
-import kh.edu.istad.restapi.dto.CategoryUpdateIconRequest;
+import kh.edu.istad.stockms.dto.CategoryResponse;
+import kh.edu.istad.stockms.dto.CategoryUpdateIconRequest;
 
 import java.util.List;
 

@@ -1,6 +1,6 @@
-package kh.edu.istad.restapi.repository;
+package kh.edu.istad.stockms.repository;
 
-import kh.edu.istad.restapi.model.Category;
+import kh.edu.istad.stockms.model.Category;
 import org.springframework.data.domain.Sort;
 import org.springframework.data.jpa.repository.JpaRepository;
 import org.springframework.data.jpa.repository.Modifying;
