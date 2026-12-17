@@ -1,5 +1,6 @@
 package kh.edu.istad.restapi.controller;
 
+import jakarta.validation.Valid;
 import kh.edu.istad.restapi.dto.UserCreateRequest;
 import kh.edu.istad.restapi.dto.UserResponse;
 import kh.edu.istad.restapi.service.UserService;
@@ -20,7 +21,8 @@ public class UserController {
 
 
     @PostMapping
-    public UserResponse create(@RequestBody UserCreateRequest userCreateRequest){
+    public UserResponse create(@Valid @RequestBody UserCreateRequest userCreateRequest) {
+
         return userService.create(userCreateRequest);
     }
 
@@ -28,17 +30,17 @@ public class UserController {
     public Page<UserResponse> getAllWithPaging(
             @RequestParam(required = false, defaultValue = "0") int pageNumber,
             @RequestParam(required = false, defaultValue = "25") int pageSize
-    ){
-        return  userService.getAllWithPaging(pageNumber, pageSize);
+    ) {
+        return userService.getAllWithPaging(pageNumber, pageSize);
     }
 
     @GetMapping("/all")
-    public List<UserResponse> getAll(){
+    public List<UserResponse> getAll() {
         return userService.getAll();
     }
 
     @GetMapping("/{id}")
-    public UserResponse getById(@PathVariable UUID id){
+    public UserResponse getById(@PathVariable UUID id) {
         return userService.getById(id);
     }
 
